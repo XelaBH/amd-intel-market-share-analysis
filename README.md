@@ -4,7 +4,7 @@ Regression analysis in Python (pandas, statsmodels) of AMD and Intel financial d
 
 **Result:** for AMD, R&D spend and ROI together explain about **64%** of the variation in market share. The previous year's R&D is the strongest single predictor tested (R² ≈ 0.60), which fits the idea that R&D pays off with a delay. Once a time trend is added, the relationship is no longer significant, so the evidence points to an association and does not prove cause and effect.
 
-![Market share and R&D trends](images/market_share_and_rd_trends.png)
+![Market share and R&D trends](market_share_and_rd_trends.png)
 
 ## Business question
 
@@ -14,7 +14,7 @@ AMD went from about 19% of the x86 CPU market in 2016 to about 37% in 2021, whil
 
 - Annual data for **AMD and Intel, 2012–2022** (22 company-years), from Macrotrends and Statista
 - Variables: x86 CPU market share, R&D spend, ROI, net profit, operating costs, global inflation
-- Stored in [`data/amd_intel_2012_2022.csv`](data/amd_intel_2012_2022.csv)
+- Stored in [`data/amd_intel_2012_2022.csv`](amd_intel_2012_2022.csv)
 
 ## Approach
 
@@ -38,7 +38,7 @@ AMD went from about 19% of the x86 CPU market in 2016 to about 37% in 2021, whil
 
 *pp = percentage points of market share*
 
-![AMD market share vs R&D](images/amd_share_vs_rd.png)
+![AMD market share vs R&D](amd_share_vs_rd.png)
 
 ## What it means
 
