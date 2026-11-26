@@ -14,7 +14,7 @@ AMD went from about 19% of the x86 CPU market in 2016 to about 37% in 2021, whil
 
 - Annual data for **AMD and Intel, 2012–2022** (22 company-years), from Macrotrends and Statista
 - Variables: x86 CPU market share, R&D spend, ROI, net profit, operating costs, global inflation
-- Stored in [`data/amd_intel_2012_2022.csv`](amd_intel_2012_2022.csv)
+- Stored in (amd_intel_2012_2022.csv)
 
 ## Approach
 
